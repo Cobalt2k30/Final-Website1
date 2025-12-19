@@ -1,0 +1,105 @@
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>NovaTech University | Services</title>
+
+  <style>
+    h1.light-mode {
+        color: white;
+    }
+    body {
+      background-image: #13171A;
+      color: #F6F7F8;
+      font-family: Arial, sans-serif;
+      margin: 0;
+      text-align: center;
+      transition: background 0.3s, color 0.3s;
+    
+    }
+    body.light-mode {
+      background: #F6F7F8;
+      color: #13171A;
+    }
+    header {
+      padding: 20px;
+      background: #0D1113;
+    }
+    header h1 {
+      margin: 0;
+      color: rgb(246, 244, 244);
+    }
+    nav a {
+      color: #F6F7F8;
+      text-decoration: none;
+      margin: 0 15px;
+    }
+    main {
+      padding: 40px 20px;
+    }
+    button {
+      padding: 10px 20px;
+      margin: 10px;
+      border: none;
+      border-radius: 8px;
+      background: #007BFF;
+      color: white;
+      cursor: pointer;
+      font-size: 16px;
+      transition: background 0.3s;
+    }
+    
+    footer {
+      background: #0D1113;
+      padding: 10px;
+      color: #aaa;
+      font-size: 14px;
+      
+    }
+  </style>
+</head>
+
+<body background="bg.png" width="100px" height-="100px">
+
+  <nav>
+    <a href="/">Home</a>
+    <a href="about.html">About</a>
+    <a href="service.html">Services</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <section>
+    <h1>Our Services</h1>
+    <p>What NovaTech University offers</p>
+    <ul>
+      <li>🚀 Engineering & Technology Programs</li>
+      <li>🤖 Artificial Intelligence & Robotics</li>
+      <li>💻 Computer Science & Cybersecurity</li>
+      <li>🔬 Research & Innovation Labs</li>
+      <li>🌎 Global Internship Opportunities</li>
+    </ul>
+  </section>
+
+  <footer>
+    © 2025 NovaTech University
+  </footer>
+  <script>
+    
+      function toggleMode() {
+      document.body.classList.toggle('light-mode');
+      const btn = document.getElementById("modeBtn");
+      if (document.body.classList.contains('light-mode')) {
+        btn.innerText = ":sun_with_face: Light Mode";
+      } else {
+        btn.innerText = ":new_moon_with_face: Dark Mode";
+      }
+    }
+
+    function showMessage() {
+      document.getElementById("demo").innerHTML =
+        "Contact us for enrollment at NovaTech@gmail.com";
+    }
+</script>
+
+</body>
+</html>

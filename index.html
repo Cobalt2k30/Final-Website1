@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>NovaTech University</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #13171A;
+      color: #F6F7F8;
+      transition: background 0.3s, color 0.3s;
+      z-index: 1;
+      position: relative;
+    }
+
+    body.light-mode {
+      background: #F6F7F8;
+      color: #13171A;
+    }
+    
+
+
+    video {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -2;
+}
+
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.5);
+  z-index: -1;
+}
+
+
+
+
+
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 30px;
+      background: rgba(0,0,0,0.7);
+    }
+
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    button {
+      padding: 8px 15px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    section {
+      min-height: 100vh;
+      padding: 120px 40px;
+      text-align: center;
+    }
+
+    h1, h2 {
+      margin-bottom: 20px;
+    }
+
+    #modalBackdrop {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,0.8);
+      z-index: 2000;
+    }
+
+    .modal {
+      background: #191d1f;
+      padding: 30px;
+      border-radius: 20px;
+      max-width: 350px;
+      margin: 120px auto;
+    }
+
+    input {
+      padding: 10px;
+      margin: 10px;
+      border-radius: 6px;
+      border: none;
+    }
+  </style>
+</head>
+
+<body>
+
+  <video autoplay muted loop playsinline>
+  <source src="promo.mp4" type="video/mp4">
+ </video>
+
+<div class="overlay"></div>
+
+  <div class="overlay"></div>
+
+  <nav>
+    <nav> 
+      <a href="/">Home</a>
+      <a href="about.html">About</a>
+      <a href="service.html">Services</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <button onclick="toggleMode()" id="modeBtn">🌙 Dark Mode</button>
+  </nav>
+
+  <section id="home">
+    <h1>NovaTech University</h1>
+    <p>The Future of Innovation</p>
+    <button onclick="openModal()">Apply Now</button>
+ 
+
+  <div id="modalBackdrop">
+    <div class="modal">
+      <p>Apply today and become the future of innovation 🚀</p>
+      <button onclick="closeModal()">Close</button>
+    </div>
+  </div>
+
+  <script>
+    function toggleMode() {
+      document.body.classList.toggle('light-mode');
+      const btn = document.getElementById("modeBtn");
+      if (document.body.classList.contains('light-mode')) {
+        btn.innerText = "☀️ Light Mode"
+      } else {
+        btn.innerText = "🌙 Dark Mode";
+      }
+    }
+        
+   
+    document.getElementById("myForm").addEventListener("submit", function(event) {
+      event.preventDefault();
+      let name = document.getElementById("nameInput").value;
+      document.getElementById("result").innerHTML =
+        "Hello, " + name + "! 👋 Thanks for reaching out to NovaTech.";
+    });
+
+
+    document.getElementById("myButton").addEventListener("dblclick", function() {
+      document.getElementById("demo").innerHTML =
+        "You triggered a double-click event! 🚀";
+    });
+
+
+    function openModal() {
+      document.getElementById("modalBackdrop").style.display = "block";
+    }
+
+    function closeModal() {
+      document.getElementById("modalBackdrop").style.display = "none";
+    }
+  </script>
+
+</body>
+</html>

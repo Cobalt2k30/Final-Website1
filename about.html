@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>NovaTech University</title>
+
+</head>
+<style>
+    h1.light-mode {
+        color: white;
+    }
+    body {
+      background-image: #13171A;
+      color: #F6F7F8;
+      font-family: Arial, sans-serif;
+      margin: 0;
+      text-align: center;
+      transition: background 0.3s, color 0.3s;
+    
+    }
+    body.light-mode {
+      background: #F6F7F8;
+      color: #13171A;
+    }
+    header {
+      padding: 20px;
+      background: #0D1113;
+    }
+    header h1 {
+      margin: 0;
+      color: rgb(246, 244, 244);
+    }
+    nav a {
+      color: #F6F7F8;
+      text-decoration: none;
+      margin: 0 15px;
+    }
+    main {
+      padding: 40px 20px;
+    }
+    button {
+      padding: 10px 20px;
+      margin: 10px;
+      border: none;
+      border-radius: 8px;
+      background: #007BFF;
+      color: white;
+      cursor: pointer;
+      font-size: 16px;
+      transition: background 0.3s;
+    }
+    
+    footer {
+      background: #0D1113;
+      padding: 10px;
+      color: #aaa;
+      font-size: 14px;
+      
+    }
+  </style>
+<body background="bg.png" width="100px" height-="100px">
+  <header>
+    <h1>NovaTech University</h1>
+    <nav> 
+      <a href="/">Home</a>
+      <a href="about.html">About</a>
+      <a href="service.html">Services</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Welcome to the Future of Innovation</h2>
+    <p>Where technology meets creativity. Explore, learn, and shape tomorrow at NovaTech.</p>
+    <button onclick="toggleMode()" id="modeBtn">🌙 Dark Mode</button>
+    <button id="myButton">Double Click Me To Learn More</button>
+
+    <p id="demo"></p>
+  </main>
+
+
+  
+
+  <script>
+    function toggleMode() {
+      document.body.classList.toggle('light-mode');
+      const btn = document.getElementById("modeBtn");
+      if (document.body.classList.contains('light-mode')) {
+        btn.innerText = ":sun_with_face: Light Mode";
+      } else {
+        btn.innerText = ":new_moon_with_face: Dark Mode";
+
+      }
+    }
+
+    function showMessage() {
+      document.getElementById("demo").innerHTML =
+        "Contact us for enrollment at NovaTech@gmail.com";
+    }
+
+    document.getElementById("myButton").addEventListener("dblclick", function() {
+      document.getElementById("demo").innerHTML =
+        "A technology-driven university focused on innovation, engineering, and future leaders. 🚀";
+    });
+  </script>
+</body>
+<footer>
+    <p>© 2025 NovaTech University   </p>
+  </footer>
+</html>
+
